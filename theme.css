@@ -1,0 +1,80 @@
+/* MangaBuddy original-inspired navy + teal brand palette */
+:root {
+  --ink: #03111c;
+  --paper: #f3f8f9;
+  --orange: #11aebb;
+  --lime: #bdeff1;
+  --muted: #637680;
+  --line: rgba(3, 17, 28, .15);
+}
+
+.site-header,
+.hero,
+footer { background-color: #03111c; }
+
+.hero-backdrop {
+  background:
+    radial-gradient(circle at 78% 35%, rgba(17, 174, 187, .28), transparent 31%),
+    linear-gradient(115deg, #03111c 40%, #092b35);
+}
+
+.brand-mark { background: #11aebb; }
+.brand > span:last-child > span { color: #18c4d0; }
+.brand img { display: block; width: 184px; height: auto; }
+footer .brand img { width: 205px; }
+
+.button {
+  background: #11aebb;
+  box-shadow: 0 7px 0 #087984;
+}
+
+.button:hover { box-shadow: 0 9px 0 #087984; }
+.button-small { box-shadow: none; }
+.eyebrow span { background: #18c4d0; }
+h1 em,
+h2 em,
+.kicker,
+.meta,
+.fresh-grid span { color: #11aebb; }
+
+.ticker {
+  background: #bdeff1;
+  color: #03111c;
+}
+
+.ticker i { color: #0b8994; }
+.save.saved { background: #bdeff1; }
+
+.library-section {
+  background: #11aebb;
+  color: #03111c;
+}
+
+.library-copy .kicker { color: #d9fbfc; }
+.library-copy h2 em { color: white; }
+.library-copy li { border-color: rgba(3, 17, 28, .25); }
+.library-visual { background: #03111c; }
+.progress i { background: #11aebb; }
+.progress-row b { color: #087984; }
+
+.faq-list details[open] summary span {
+  background: #11aebb;
+  border-color: #11aebb;
+}
+
+.search-panel { background: #03111c; }
+.fresh-section { background: #e8f2f4; }
+
+:focus-visible {
+  outline: 3px solid #18c4d0;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
